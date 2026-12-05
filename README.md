@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Linux-Resources-Useful-Links](https://github.com/MarshMeadow/Linux-Resources-Useful-Links)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # 🌐 Linux Resources & Useful Links
 
 A huge collection of useful Linux websites, downloads, documentation, software, gaming, development, security, communities, and support resources.
